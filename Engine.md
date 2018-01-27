@@ -1,0 +1,1 @@
+The engine is the part of pixel_lang that holds a program and controls when the [pistons](Piston) run. 
