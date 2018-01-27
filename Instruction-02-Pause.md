@@ -3,7 +3,9 @@
 
 ### Color Structure
 0bCCCCTTTTTTTTTTTTTTTTTTTT
+
 C = Control Code (Instruction) [4 bits]
+
 T = Time (Cycles to wait) [20 bits]
 
 ### Description
