@@ -5,12 +5,12 @@
 0bCCCC000000444X333Y222111
 * C = Control Code (Instruction) [4 bits]
 * 0 = Free bit [14 bits]
-* 1 = Direction 1 [3 bits] (See Direction::DIRECTIONS for order)
-* 2 = Direction 2 [3 bits] (See Direction::DIRECTIONS for order)
+* 1 = Direction 1 [3 bits]
+* 2 = Direction 2 [3 bits]
 * Y = Toggle 3rd direction [1 bits]
-* 3 = Direction 3 [3 bits] (See Direction::DIRECTIONS for order)
+* 3 = Direction 3 [3 bits]
 * X = Toggle 4th direction [1 bits]    
-* 4 = Direction 4 [3 bits] (See Direction::DIRECTIONS for order)
+* 4 = Direction 4 [3 bits]
 
 ### Directions
 0. up
