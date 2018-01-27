@@ -1,5 +1,5 @@
-### Control Code
+## Control Code
 0x0
 
-### Description
+## Description
 Ends the reading piston.
