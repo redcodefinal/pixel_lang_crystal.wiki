@@ -1,1 +1,1 @@
-A single pixel on the image whose color directly corresponds to what [instruction](Instruction)it will run.
+A single pixel on the image whose color directly corresponds to what [instruction](Instruction) it will run.
