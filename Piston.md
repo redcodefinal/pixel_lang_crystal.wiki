@@ -1,0 +1,1 @@
+A reader that moves across and program and executes [instructions](Instruction)
